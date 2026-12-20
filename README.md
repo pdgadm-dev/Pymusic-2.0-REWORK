@@ -9,7 +9,7 @@ A lightweight, local CLI music player built with Python and `pygame`. It manages
 - **Local Import:** Import individual audio files, entire folders, or `.zip` archives (`.mp3`, `.wav`, `.ogg`, `.flac`, `.m4a`, `.aac`, `.wma`, `.opus`, `.webm`), automatically converting non-MP3 formats with `ffmpeg`.
 - **Playback Controls:** Play full playlists or individual songs, pause/resume, skip, stop, adjust volume (`0–100`), and switch audio output devices.
 - **Stats & Discord RPC:** Tracks usage statistics in `user_stats.json` and updates Discord Rich Presence in the background.
-- **Extensible Integrations:** Automatically discovers and loads plugins from `integrations/` with a thread-safe API, persistent config, and lifecycle hooks.
+- **Extensible Integrations:** Automatically discovers and loads plugins from `integrations/` with a thread-safe API, persistent config, and lifecycle hooks. (the integration system comes with 2 pre-made integrations, unzip them to activate them)
 
 ## Project Structure
 
