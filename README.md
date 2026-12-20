@@ -85,4 +85,4 @@ venv\Scripts\python.exe main.py
 
 ## Integrations
 
-PyMusic includes an event-driven plugin system. See [integrations/README.md](integrations/README.md) for how to configure existing overlays or build your own integration.
+PyMusic includes an event-driven plugin system. See [integrations/integrations documentation.md](integrations/integrations documentation.md) for how to configure existing overlays or build your own integration.
