@@ -24,7 +24,7 @@ project_root/
 ├── yt-dlp.exe                 # Downloaded by setup.bat (optional fallback to lib)
 ├── integrations/
 │   ├── integration_base.py    # IntegrationManager, PyMusicAPI, IntegrationMeta
-│   ├── README.md              # Integration developer documentation
+│   ├── integration documentation.md              # Integration developer documentation
 │   ├── streamlabs/            # Full overlay (default port 8766)
 │   └── obs_overlay/           # Slide-in OBS overlay (default port 8767)
 ├── Lists/                     # JSON playlists (1L.json, 2L.json, ...)
